@@ -14,7 +14,7 @@
   "license": "ISC",
   "description": "Quantum RNG REST API",
   "dependencies": {
-    "express": "^4.18.2",
+    "express": "^5.2.1",
     "node-addon-api": "^6.1.0",
     "node-gyp": "^9.4.0",
     "swagger-jsdoc": "^6.2.8",
